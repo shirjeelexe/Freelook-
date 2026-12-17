@@ -1,0 +1,1 @@
+{"required":true,"package":"dev.freelook.mixin","compatibilityLevel":"JAVA_21","client":["CameraMixin","MouseMixin","HandMixin"],"injectors":{"defaultRequire":1}}
