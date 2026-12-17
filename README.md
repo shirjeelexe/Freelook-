@@ -29,24 +29,6 @@ Both keybinds can be changed in Minecraft’s Controls menu.
 4. Put the jar in that instance’s `mods` folder and launch Minecraft.
 5. [Mod Menu](https://modrinth.com/mod/modmenu) is optional; install it to open FreeLook settings from its config button.
 
-## Build from source
-
-Each version folder is a separate Gradle project. Use JDK 21, open the folder for the Minecraft version you want, and run:
-
-```powershell
-.\gradlew.bat build
-```
-
-The jar is created in that version folder’s `build/libs/` directory. Build with the matching folder, such as `1.21.2`, for a Minecraft 1.21.2 jar.
-
-Supported Minecraft versions:
-
-`1.21`, `1.21.1`, `1.21.2`, `1.21.3`, `1.21.4`, `1.21.5`, `1.21.6`, `1.21.7`, `1.21.8`, `1.21.9`, `1.21.10`, `1.21.11`
-
-## AI-assisted development
-
-AI assistance was used to generate substantial portions of the source code and project documentation. The project author provided the requirements and directed revisions and testing.
-
 ## Links
 
 - [Source code and website](https://github.com/shirjeelexe/Freelook-)
